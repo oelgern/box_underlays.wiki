@@ -175,7 +175,7 @@ The author has no CAD experience and offers the following procedure only as an e
 
 4. Using distances recorded calculate the coordinates of each corner, each center of arc, and each arc limit, draw the grid of axes noting the calculated x and y coordinates. As there may be slight differences due to non-square faces and measuring errors, check that the sum of all portion dimensions add up to the expected overall dimension values. If adjustments need to be made err on the side of making an underlayment feature smaller.
 
-5. Make a copy of the empty_layers.dxf and name it appropriately. The standard so far has been <larger lid face dimension>x<smaller lid face dimension>x<total depth of enclosure>.dxf.
+5. Make a copy of the empty_layers.dxf and name it appropriately. The standard so far has been \<larger lid face dimension\>x\<smaller lid face dimension\>x\<total depth of enclosure\>.dxf.
 
 6. Using the CAD application add the calculated axes to the **axes** layer.
 
