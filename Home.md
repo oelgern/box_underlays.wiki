@@ -130,7 +130,7 @@ While the process of making an underlayment is straightforward, it will help to 
 
 List of known boxes that appear to be useful:
 
-| Outside dimensions | Model                        | Marking | Underlay Available | Underlay Tested | Observed Price* |
+| Outside dimensions | Model                        | Marking | Template Available | Template Tested | Observed Price* |
 | ------------------ |:----------------------------:|:-------:|:------------------:|:---------------:| ---------------:|
 | 63x58x35 mm        | Unknown                      | None    | Yes                | No              | 1.98            |
 | 83x58x33 mm        | Unknown                      | Unknown | No                 | N/A             | 2.19            |
