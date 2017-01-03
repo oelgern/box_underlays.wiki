@@ -33,11 +33,11 @@ While the process of making an underlayment is straightforward, it will help to 
 
  * **holes** can be used to represent the circumference of holes that need to be cut in the underlayment.
  * **legend** can be used to represent printable text and symbols.
- * **controls** can be used to show non-printable panel elements that are not otherwise represented. These can include profiles of external elements such as control knobs and pushbutton bezels. By including these elements one can get a better feel for spatial relationships between these elements and the other panel features.
+ * **controls** can be used to show non-printable panel elements that are not otherwise represented. These can include profiles of external elements such as control knobs and pushbutton bezels and the outline of physical parts under the panel. By including these elements one can get a better feel for spatial relationships between these elements and the other panel features.
+ * **axes** is used for references--corners of rectangles, centers and/or tangents of arcs/circles, etc). The existing axes are used to construct the **outline** layer and will probably not need to be changed.
+ * **outline** is used to construct the **bare_hatch** layer and will probably not need to be changed.
  * **bare_hatch** is the background color (default is black) and extends to the limits of what is used for the underlayment. Other than the color, this layer will probably not need to be changed.
  * **bare_creases** is used for lines to indicate where one scores the cardstock to aid in bending it where appropriate. This layer will probably not need to be changed.
- * **outline** is used to construct the **bare_hatch** layer and will probably not need to be changed.
- * **axes** is used to construct the **outline** layer and will probably not need to be changed.
 
  <img src="https://github.com/oelgern/box_underlays/wiki/images/raw_panel.png" width="320">
 
@@ -108,6 +108,18 @@ While the process of making an underlayment is straightforward, it will help to 
 
 ---
 
+<img src="https://github.com/oelgern/box_underlays/wiki/images/100x68x50_example.png" width="480">
+
+100x68x50mm enclosure
+
+---
+
+<img src="https://github.com/oelgern/box_underlays/wiki/images/115x90x55_example.png" width="480">
+
+115x90x55mm enclosure
+
+---
+
 <img src="https://github.com/oelgern/box_underlays/wiki/images/158x90x60_example.png" width="480">
 
 158x90x60mm enclosure
@@ -124,8 +136,8 @@ List of known boxes that appear to be useful:
 | 83x58x33 mm        | Unknown                      | Unknown | No                 | N/A             | 2.19            |
 | 83x81x56 mm        | Unknown                      | Unknown | No                 | N/A             | 4.66            |
 | 85x58x33 mm        | Unknown                      | KH-F20  | Yes                | Yes             | 1.66            |
-| 100x68x50 mm       | D7782 (on label on bag)      | KH-F4   | No                 | N/A             | 2.28            |
-| 115x90x55 mm       | D7783 (on label on bag)      | KH-F3   | No                 | N/A             | 3.19            |
+| 100x68x50 mm       | D7782? (on label on bag)     | KH-F4   | Yes                | N/A             | 2.28            |
+| 115x90x55 mm       | D7783? (on label on bag)     | KH-F3   | No                 | N/A             | 3.19            |
 | 120x120x90 mm      | Unknown                      | Unknown | No                 | N/A             | 10.78           |
 | 158x90x60 mm       | Unknown                      | KH-F2   | Yes                | N/A             | 4.13            |
 | 160x110x90 mm      | Unknown                      | Unknown | No                 | N/A             | 8.78            |
@@ -137,7 +149,7 @@ List of known boxes that appear to be useful:
 | 230x150x85 mm      | Unknown                      | Unknown | No                 | N/A             | 11.06           |
 | 265x185x95 mm      | Unknown                      | Unknown | No                 | N/A             | 15.98           |
 
-*: USD, on ebay, single quantity, shipped to US.
+*: USD, on ebay, single quantity, shipped to US, as of 2017-01-01.
 
 #Selection/Notes
 
@@ -147,6 +159,6 @@ To date all less expensive boxes found have a beige body, four screws (one for e
 
 Most boxes are marketed as "waterproof". Only some boxes are marketed as "clear" or "transparent"--be sure to examine advertising pictures. All boxes must actually have a transparent top to be compatible with the underlayments.
 
-Most (all?) boxes have a circular injection mold flash point. This flash is maybe 2-3 mm diameter and located in the center of the lid. Some of the larger boxes also have eject pin marks. Most of these can be removed with a fair bit of sanding and polishing.
+Most (all?) boxes have a circular injection mold flash point. This flash is maybe 2-3 mm diameter and located in the center of the lid. Some of the larger boxes also have eject pin marks. Some of the boxes have a marking (model number?) positively embossed on the underside of the lid. Most of these can be removed with a fair bit of sanding and polishing.
 
 Many additional sizes are available in addition to those listed above. Only "particularly affordable" (based on price/size) and "abundantly available" sizes are currently listed here.
