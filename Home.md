@@ -137,7 +137,7 @@ List of known boxes that appear to be useful:
 | 83x81x56 mm        | Unknown                      | Unknown | No                 | N/A             | 4.66            |
 | 85x58x33 mm        | Unknown                      | KH-F20  | Yes                | Yes             | 1.66            |
 | 100x68x50 mm       | D7782? (on label on bag)     | KH-F4   | Yes                | N/A             | 2.28            |
-| 115x90x55 mm       | D7783? (on label on bag)     | KH-F3   | No                 | N/A             | 3.19            |
+| 115x90x55 mm       | D7783? (on label on bag)     | KH-F3   | Yes                | N/A             | 3.19            |
 | 120x120x90 mm      | Unknown                      | Unknown | No                 | N/A             | 10.78           |
 | 158x90x60 mm       | Unknown                      | KH-F2   | Yes                | N/A             | 4.13            |
 | 160x110x90 mm      | Unknown                      | Unknown | No                 | N/A             | 8.78            |
@@ -162,3 +162,27 @@ Most boxes are marketed as "waterproof". Only some boxes are marketed as "clear"
 Most (all?) boxes have a circular injection mold flash point. This flash is maybe 2-3 mm diameter and located in the center of the lid. Some of the larger boxes also have eject pin marks. Some of the boxes have a marking (model number?) positively embossed on the underside of the lid. Most of these can be removed with a fair bit of sanding and polishing.
 
 Many additional sizes are available in addition to those listed above. Only "particularly affordable" (based on price/size) and "abundantly available" sizes are currently listed here.
+
+#Creating Missing Templates
+
+The author has no CAD experience and offers the following procedure only as an encouragement to others that have no experience. This procedure uses LibreCAD, but any CAD software should suffice as the elements in the templates are simple.
+
+1. Using pencil and paper, sketch a rough outline of what the template is going to look like.
+
+2. Using dial calipers, measure the inside distances of the underside of the lid. Measurements from all parallel surfaces should be recorded, along with radii of arcs. Also, the depth of the inside portion of the lid should be recorded. As there may be a few thousandths of an inch difference between one feature and another symmetrical feature, measure in multiple places and err on the side of choosing measurements that will result in smaller underlayment features.
+
+3. Optional: Convert the values to millimeters, as more components seem to be specified in metric units than in imperial.
+
+4. Using distances recorded calculate the coordinates of each corner, each center of arc, and each arc limit, draw the grid of axes noting the calculated x and y coordinates. As there may be slight differences due to non-square faces and measuring errors, check that the sum of all portion dimensions add up to the expected overall dimension values. If adjustments need to be made err on the side of making an underlayment feature smaller.
+
+5. Make a copy of the empty_layers.dxf and name it appropriately. The standard so far has been <larger lid face dimension>x<smaller lid face dimension>x<total depth of enclosure>.dxf.
+
+6. Using the CAD application add the calculated axes to the **axes** layer.
+
+7. Use the appropriate axes to add the lines and arcs that make up the outline of the underlayment to the **outline** layer.
+
+8. Turn off all except the **outline** layer, select all elements, and add a solid fill hatch to the **bare_hatch** layer.
+
+9. Use the appropriate axes to add the lines that make up the creases to the **bare_creases** layer.
+
+10. Save the dxf file and be sure to share your new template.
