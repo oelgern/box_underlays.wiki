@@ -33,8 +33,8 @@ While the process of making an underlayment is straightforward, it will help to 
 
  * **holes** can be used to represent the circumference of holes that need to be cut in the underlayment.
  * **legend** can be used to represent printable text and symbols.
- * **controls** can be used to show non-printable panel elements that are not otherwise represented. These can include profiles of external elements such as control knobs and pushbutton bezels and the outline of physical parts under the panel. By including these elements one can get a better feel for spatial relationships between these elements and the other panel features.
- * **axes** is used for references--corners of rectangles, centers and/or tangents of arcs/circles, etc). The existing axes are used to construct the **outline** layer and will probably not need to be changed.
+ * **controls** can be used to show non-printable panel elements that are not otherwise represented. These can include profiles of external elements such as control knobs and pushbutton bezels and the outline of physical parts under the panel. By including these elements one can get a better feel for spatial relationships between these elements and the other project features.
+ * **axes** is used for points of reference--corners of rectangles, centers and/or tangents of arcs/circles, etc). The existing axes are used to construct the **outline** layer and will probably not need to be changed. Additionaly axes can be used to represent things such as centers of holes and knobs and corners of rectangular LCD modules or 7-segment LED modules.
  * **outline** is used to construct the **bare_hatch** layer and will probably not need to be changed.
  * **bare_hatch** is the background color (default is black) and extends to the limits of what is used for the underlayment. Other than the color, this layer will probably not need to be changed.
  * **bare_creases** is used for lines to indicate where one scores the cardstock to aid in bending it where appropriate. This layer will probably not need to be changed.
@@ -167,7 +167,7 @@ Many additional sizes are available in addition to those listed above. Only "par
 
 The author has no CAD experience and offers the following procedure only as an encouragement to others that have no experience. This procedure uses LibreCAD, but any CAD software should suffice as the elements in the templates are simple.
 
-1. Using pencil and paper, sketch a rough outline of what the template is going to look like.
+1. Using pencil and paper, sketch a rough outline of what the template is going to look like. Include in the sketch the portions that will cover the edges of the underside of the lid and portions of those edges that curve and bend around the corners. Also include a tab (6mm width seems to be enough) to overlap the edge corner to tape to the adjacent edge side.
 
 2. Using dial calipers, measure the inside distances of the underside of the lid. Measurements from all parallel surfaces should be recorded, along with radii of arcs. Also, the depth of the inside portion of the lid should be recorded. As there may be a few thousandths of an inch difference between one feature and another symmetrical feature, measure in multiple places and err on the side of choosing measurements that will result in smaller underlayment features.
 
@@ -177,7 +177,7 @@ The author has no CAD experience and offers the following procedure only as an e
 
 5. Make a copy of the empty_layers.dxf and name it appropriately. The standard so far has been \<larger lid face dimension\>x\<smaller lid face dimension\>x\<total depth of enclosure\>.dxf.
 
-6. Using the CAD application add the calculated axes to the **axes** layer.
+6. Using the CAD application add the calculated axes' values to the **axes** layer.
 
 7. Use the appropriate axes to add the lines and arcs that make up the outline of the underlayment to the **outline** layer.
 
@@ -185,4 +185,4 @@ The author has no CAD experience and offers the following procedure only as an e
 
 9. Use the appropriate axes to add the lines that make up the creases to the **bare_creases** layer.
 
-10. Save the dxf file and be sure to share your new template.
+10. Save the dxf file and be sure to share your new template--contact the repository author if you need help with this.
