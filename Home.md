@@ -1,5 +1,4 @@
-DXF template files for printable panel underlayments to fit project boxes with
- transparent lids.
+DXF template files for printable panel underlayments to fit project boxes with transparent lids--create professional-looking projects with simple, common tools, and affordable boxes.
 
 <img src="https://github.com/oelgern/box_underlays/wiki/images/summary.png" width="640">
 
@@ -21,7 +20,7 @@ These enclosures can be used to make professional-looking projects with high-qua
 
 <img src="https://github.com/oelgern/box_underlays/wiki/images/tools.jpg" width="320">
 
-The tools seen here along with a computer, a printer, dxf editing software, and optionally tape are really all you need to make great looking panels for your project.
+As long as all components in your project that a user needs to touch are mounted in or can protrude through circular holes, the tools seen here along with a computer, a printer, dxf editing software, and optionally tape are really all you need to make great looking panels for your project.
 
 ---
 
@@ -45,21 +44,23 @@ While the process of making an underlayment is straightforward, it will help to 
 
 3. Using a utility knife and a straight edge where appropriate, cut the outline and controls lines.
 
-<img src="https://github.com/oelgern/box_underlays/wiki/images/cutting.jpg" width="320">
+ <img src="https://github.com/oelgern/box_underlays/wiki/images/cutting.jpg" width="320">
 
 4. Using a utility knife and a straight edge score, but do not completely cut, along the crease lines.
 
 5. Bend the underlayment along the creases.
 
+ <img src="https://github.com/oelgern/box_underlays/wiki/images/folding.jpg" width="320">
+
 6. Using a permanent marker fill and cover the white creases and edges to match the background color.
 
-<img src="https://github.com/oelgern/box_underlays/wiki/images/finishing.jpg" width="320">
+ <img src="https://github.com/oelgern/box_underlays/wiki/images/finishing.jpg" width="320">
 
 7. Drill the appropriate holes in the enclosure lid.
 
 8. Tuck the underlayment into the lid and, optionally tape the tabs so that the flaps are against the inside sides of the enclosure lid.
 
-<img src="https://github.com/oelgern/box_underlays/wiki/images/taping.jpg" width="320">
+ <img src="https://github.com/oelgern/box_underlays/wiki/images/taping.jpg" width="320">
 
 #Examples
 
@@ -133,20 +134,20 @@ List of known boxes that appear to be useful:
 | Outside dimensions | Model                        | Marking | Template Available | Template Tested | Observed Price* |
 | ------------------ |:----------------------------:|:-------:|:------------------:|:---------------:| ---------------:|
 | 63x58x35 mm        | Unknown                      | None    | Yes                | No              | 1.98            |
-| 83x58x33 mm        | Unknown                      | Unknown | No                 | N/A             | 2.19            |
-| 83x81x56 mm        | Unknown                      | Unknown | No                 | N/A             | 4.66            |
+| 83x58x33 mm        | Unknown                      | Unknown | NO                 | N/A             | 2.19            |
+| 83x81x56 mm        | Unknown                      | Unknown | NO                 | N/A             | 4.66            |
 | 85x58x33 mm        | Unknown                      | KH-F20  | Yes                | Yes             | 1.66            |
 | 100x68x50 mm       | D7782? (on label on bag)     | KH-F4   | Yes                | N/A             | 2.28            |
 | 115x90x55 mm       | D7783? (on label on bag)     | KH-F3   | Yes                | N/A             | 3.19            |
-| 120x120x90 mm      | Unknown                      | Unknown | No                 | N/A             | 10.78           |
+| 120x120x90 mm      | Unknown                      | Unknown | NO                 | N/A             | 10.78           |
 | 158x90x60 mm       | Unknown                      | KH-F2   | Yes                | N/A             | 4.13            |
-| 160x110x90 mm      | Unknown                      | Unknown | No                 | N/A             | 8.78            |
-| 160x160x90 mm      | Unknown                      | Unknown | No                 | N/A             | 8.98            |
+| 160x110x90 mm      | Unknown                      | Unknown | NO                 | N/A             | 8.78            |
+| 160x160x90 mm      | Unknown                      | Unknown | NO                 | N/A             | 8.98            |
 | 7.3x5.7x3.0 in     | Jameco Valuepro 203-112F-1-R | Unknown | No                 | N/A             | 19.80           |
-| 200x120x56 mm      | Unknown                      | Unknown | No                 | N/A             | 10.48           |
-| 200x120x75 mm      | Unknown                      | Unknown | No                 | N/A             | 7.57            |
+| 200x120x56 mm      | Unknown                      | Unknown | NO                 | N/A             | 10.48           |
+| 200x120x75 mm      | Unknown                      | Unknown | NO                 | N/A             | 7.57            |
 | 200x120x113 mm     | Unknown                      | Unknown | No                 | N/A             | 15.58           |
-| 230x150x85 mm      | Unknown                      | Unknown | No                 | N/A             | 11.06           |
+| 230x150x85 mm      | Unknown                      | Unknown | NO                 | N/A             | 11.06           |
 | 265x185x95 mm      | Unknown                      | Unknown | No                 | N/A             | 15.98           |
 
 *: USD, on ebay, single quantity, shipped to US, as of 2017-01-01.
@@ -186,3 +187,4 @@ The author has no CAD experience and offers the following procedure only as an e
 9. Use the appropriate axes to add the lines that make up the creases to the **bare_creases** layer.
 
 10. Save the dxf file and be sure to share your new template--contact the repository author if you need help with this.
+
