@@ -56,7 +56,7 @@ While the process of making an underlayment is straightforward, it will help to 
 
  <img src="https://github.com/oelgern/box_underlays/wiki/images/finishing.jpg" width="320">
 
-7. Drill the appropriate holes in the enclosure lid.
+7. Drill the appropriate holes in the enclosure lid. Making an extra underlayment and/or installing the underlayment may assist with positioning of the holes when drilling. Additionally, making a smaller pilot hole will also usually help position the holes more accurately.
 
 8. Tuck the underlayment into the lid and, optionally tape the tabs so that the flaps are against the inside sides of the enclosure lid.
 
@@ -137,10 +137,10 @@ List of known boxes that appear to be useful:
 | 83x58x33 mm        | Unknown                      | Unknown | NO                 | N/A             | 2.19            |
 | 83x81x56 mm        | Unknown                      | Unknown | NO                 | N/A             | 4.66            |
 | 85x58x33 mm        | Unknown                      | KH-F20  | Yes                | Yes             | 1.66            |
-| 100x68x50 mm       | D7782? (on label on bag)     | KH-F4   | Yes                | N/A             | 2.28            |
-| 115x90x55 mm       | D7783? (on label on bag)     | KH-F3   | Yes                | N/A             | 3.19            |
+| 100x68x50 mm       | D7782? (on label on bag)     | KH-F4   | Yes                | No              | 2.28            |
+| 115x90x55 mm       | D7783? (on label on bag)     | KH-F3   | Yes                | No              | 3.19            |
 | 120x120x90 mm      | Unknown                      | Unknown | NO                 | N/A             | 10.78           |
-| 158x90x60 mm       | Unknown                      | KH-F2   | Yes                | N/A             | 4.13            |
+| 158x90x60 mm       | Unknown                      | KH-F2   | Yes                | No              | 4.13            |
 | 160x110x90 mm      | Unknown                      | Unknown | NO                 | N/A             | 8.78            |
 | 160x160x90 mm      | Unknown                      | Unknown | NO                 | N/A             | 8.98            |
 | 7.3x5.7x3.0 in     | Jameco Valuepro 203-112F-1-R | Unknown | No                 | N/A             | 19.80           |
