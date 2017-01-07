@@ -131,24 +131,24 @@ While the process of making an underlayment is straightforward, it will help to 
 
 List of known boxes that appear to be useful:
 
-| Outside dimensions | Model                        | Marking | Template Available | Template Tested | Observed Price* |
-| ------------------ |:----------------------------:|:-------:|:------------------:|:---------------:| ---------------:|
-| 63x58x35 mm        | Unknown                      | None    | Yes                | No              | 1.98            |
-| 83x58x33 mm        | Unknown                      | Unknown | NO                 | N/A             | 2.19            |
-| 83x81x56 mm        | Unknown                      | Unknown | NO                 | N/A             | 4.66            |
-| 85x58x33 mm        | Unknown                      | KH-F20  | Yes                | Yes             | 1.66            |
-| 100x68x50 mm       | D7782? (on label on bag)     | KH-F4   | Yes                | No              | 2.28            |
-| 115x90x55 mm       | D7783? (on label on bag)     | KH-F3   | Yes                | No              | 3.19            |
-| 120x120x90 mm      | Unknown                      | Unknown | NO                 | N/A             | 10.78           |
-| 158x90x60 mm       | Unknown                      | KH-F2   | Yes                | No              | 4.13            |
-| 160x110x90 mm      | Unknown                      | Unknown | NO                 | N/A             | 8.78            |
-| 160x160x90 mm      | Unknown                      | Unknown | NO                 | N/A             | 8.98            |
-| 7.3x5.7x3.0 in     | Jameco Valuepro 203-112F-1-R | Unknown | No                 | N/A             | 19.80           |
-| 200x120x56 mm      | Unknown                      | Unknown | NO                 | N/A             | 10.48           |
-| 200x120x75 mm      | Unknown                      | Unknown | NO                 | N/A             | 7.57            |
-| 200x120x113 mm     | Unknown                      | Unknown | No                 | N/A             | 15.58           |
-| 230x150x85 mm      | Unknown                      | Unknown | NO                 | N/A             | 11.06           |
-| 265x185x95 mm      | Unknown                      | Unknown | No                 | N/A             | 15.98           |
+| Outside dimensions | Model                        | Marking | Template Available | Template Tested | Printout Dimensions | Observed Price* |
+| ------------------ |:----------------------------:|:-------:|:------------------:|:---------------:|:-------------------:| ---------------:|
+| 63x58x35 mm        | Unknown                      | None    | Yes                | No              | 71.6x89.7 mm        | 1.98            |
+| 83x58x33 mm        | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 2.19            |
+| 83x81x56 mm        | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 4.66            |
+| 85x58x33 mm        | Unknown                      | KH-F20  | Yes                | Yes             | 69.3x94.1 mm        | 1.66            |
+| 100x68x50 mm       | D7782? (on label on bag)     | KH-F4   | Yes                | No              | 83.2x115.1 mm       | 2.28            |
+| 115x90x55 mm       | D7783? (on label on bag)     | KH-F3   | Yes                | No              | 106.1x131.2 mm      | 3.19            |
+| 120x120x90 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 10.78           |
+| 158x90x60 mm       | Unknown                      | KH-F2   | Yes                | No              | 117.4x185.1 mm      | 4.13            |
+| 160x110x90 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 8.78            |
+| 160x160x90 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 8.98            |
+| 7.3x5.7x3.0 in     | Jameco Valuepro 203-112F-1-R | Unknown | No                 | N/A             | Unknown             | 19.80           |
+| 200x120x56 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 10.48           |
+| 200x120x75 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 7.57            |
+| 200x120x113 mm     | Unknown                      | Unknown | No                 | N/A             | Unknown             | 15.58           |
+| 230x150x85 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 11.06           |
+| 265x185x95 mm      | Unknown                      | Unknown | No                 | N/A             | Unknown             | 15.98           |
 
 *: USD, on ebay, single quantity, shipped to US, as of 2017-01-01.
 
