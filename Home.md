@@ -136,19 +136,19 @@ List of known boxes that appear to be compatible:
 | 63x58x35 mm        | Unknown                      | None    | Yes                | No              | 71.6x89.7 mm        | 1.98            |
 | 83x58x33 mm        | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 2.19            |
 | 83x81x56 mm        | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 4.66            |
-| 85x58x33 mm        | Unknown                      | KH-F20  | Yes                | Yes             | 69.3x94.1 mm        | 1.44            |
+| 85x58x33 mm        | D7780                        | KH-F20  | Yes                | Yes             | 69.3x94.1 mm        | 1.44            |
 | 100x68x50 mm       | D7782                        | KH-F4   | Yes                | No              | 83.2x115.1 mm       | 2.22            |
 | 115x90x55 mm       | D7783                        | KH-F3   | Yes                | No              | 106.1x131.2 mm      | 2.86            |
 | 120x120x90 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 10.78           |
-| 158x90x60 mm       | Unknown                      | KH-F2   | Yes                | No              | 117.4x185.1 mm      | 4.13            |
-| 160x110x90 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 8.66            |
+| 158x90x60 mm       | D14140                       | KH-F2   | Yes                | No              | 117.4x185.1 mm      | 4.13            |
+| 160x110x90 mm      | D14143                       | Unknown | NO                 | N/A             | Unknown             | 8.66            |
 | 160x160x90 mm      | D14133                       | KH-F5   | Yes                | N/A             | 205.4x205.4 mm      | 8.98            |
 | 7.3x5.7x3.0 in     | Jameco Valuepro 203-112F-1-R | Unknown | No                 | N/A             | Unknown             | 19.80           |
 | 200x120x56 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 10.48           |
-| 200x120x75 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 6.89            |
+| 200x120x75 mm      | D7784                        | Unknown | NO                 | N/A             | Unknown             | 6.89            |
 | 200x120x113 mm     | Unknown                      | Unknown | No                 | N/A             | Unknown             | 15.58           |
 | 230x150x85 mm**    | D14135                       | None    | Yes                | N/A             | 170.6x250.4 mm      | 11.06           |
-| 265x185x95 mm**    | Unknown                      | Unknown | No                 | N/A             | Unknown             | 14.99           |
+| 265x185x95 mm**    | D14134                       | Unknown | No                 | N/A             | Unknown             | 14.99           |
 
 *: USD, on either ebay or AliExpress, single quantity, shipped to US, as of January 2017.
 **: Six screws hold the lid on. See implications of this in Selection/Notes section.
