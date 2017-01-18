@@ -4,7 +4,7 @@ DXF template files for printable panel underlayments to fit project boxes with t
 
 #What
 
-On e-bay, alliexpress, and other places one can purchase quality electronic project enclosures with a transparent lid. The price of these enclosures start as low as 2 USD delivered to the US. The files in this repository are templates for the underlayments that fit the known available boxes.
+On ebay, AliExpress, and other places one can purchase quality electronic project enclosures with a transparent lid. The price of these enclosures start as low as 2 USD delivered to the US. The files in this repository are templates for the underlayments that fit the known available boxes.
 
 <img src="https://github.com/oelgern/box_underlays/wiki/images/timer.jpg" width=320>
 
@@ -129,40 +129,67 @@ While the process of making an underlayment is straightforward, it will help to 
 
 #Sizes
 
-List of known boxes that appear to be useful:
+List of known boxes that appear to be compatible:
 
-| Outside dimensions | Model                        | Marking | Template Available | Template Tested | Printout Dimensions | Observed Price* |
+| Outside dimensions | Model Number                 | Marking | Template Available | Template Tested | Printout Dimensions | Observed Price* |
 | ------------------ |:----------------------------:|:-------:|:------------------:|:---------------:|:-------------------:| ---------------:|
 | 63x58x35 mm        | Unknown                      | None    | Yes                | No              | 71.6x89.7 mm        | 1.98            |
 | 83x58x33 mm        | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 2.19            |
 | 83x81x56 mm        | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 4.66            |
-| 85x58x33 mm        | Unknown                      | KH-F20  | Yes                | Yes             | 69.3x94.1 mm        | 1.66            |
-| 100x68x50 mm       | D7782? (on label on bag)     | KH-F4   | Yes                | No              | 83.2x115.1 mm       | 2.28            |
-| 115x90x55 mm       | D7783? (on label on bag)     | KH-F3   | Yes                | No              | 106.1x131.2 mm      | 3.19            |
+| 85x58x33 mm        | Unknown                      | KH-F20  | Yes                | Yes             | 69.3x94.1 mm        | 1.44            |
+| 100x68x50 mm       | D7782                        | KH-F4   | Yes                | No              | 83.2x115.1 mm       | 2.22            |
+| 115x90x55 mm       | D7783                        | KH-F3   | Yes                | No              | 106.1x131.2 mm      | 2.86            |
 | 120x120x90 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 10.78           |
 | 158x90x60 mm       | Unknown                      | KH-F2   | Yes                | No              | 117.4x185.1 mm      | 4.13            |
-| 160x110x90 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 8.78            |
-| 160x160x90 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 8.98            |
+| 160x110x90 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 8.66            |
+| 160x160x90 mm      | D14133                       | KH-F5   | Yes                | N/A             | 205.4x205.4 mm      | 8.98            |
 | 7.3x5.7x3.0 in     | Jameco Valuepro 203-112F-1-R | Unknown | No                 | N/A             | Unknown             | 19.80           |
 | 200x120x56 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 10.48           |
-| 200x120x75 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 7.57            |
+| 200x120x75 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 6.89            |
 | 200x120x113 mm     | Unknown                      | Unknown | No                 | N/A             | Unknown             | 15.58           |
-| 230x150x85 mm      | Unknown                      | Unknown | NO                 | N/A             | Unknown             | 11.06           |
-| 265x185x95 mm      | Unknown                      | Unknown | No                 | N/A             | Unknown             | 15.98           |
+| 230x150x85 mm**    | D14135                       | None    | Yes                | N/A             | 170.6x250.4 mm      | 11.06           |
+| 265x185x95 mm**    | Unknown                      | Unknown | No                 | N/A             | Unknown             | 14.99           |
 
-*: USD, on ebay, single quantity, shipped to US, as of 2017-01-01.
+*: USD, on either ebay or AliExpress, single quantity, shipped to US, as of January 2017.
+**: Six screws hold the lid on. See implications of this in Selection/Notes section.
 
 #Selection/Notes
 
 The boxes used to date are all strictly cuboid in shape. There are additional boxes available that have mounting tabs attached. To date, these latter type have not been tested by the author.
 
-To date all less expensive boxes found have a beige body, four screws (one for each corner) for the lid, and include a white sealing gasket.
+To date all less expensive boxes found have a beige body, a screw for each corner of the lid, and include a white sealing gasket. Larger boxes have six screws (think layout of pool table pockets)--the area around these extra screw holes will require an extra, separate strip of appropriately colored cardstock to maintain a consistent look around the edge.
 
 Most boxes are marketed as "waterproof". Only some boxes are marketed as "clear" or "transparent"--be sure to examine advertising pictures. All boxes must actually have a transparent top to be compatible with the underlayments.
 
 Most (all?) boxes have a circular injection mold flash point. This flash is maybe 2-3 mm diameter and located in the center of the lid. Some of the larger boxes also have eject pin marks. Some of the boxes have a marking (model number?) positively embossed on the underside of the lid. Most of these can be removed with a fair bit of sanding and polishing.
 
-Many additional sizes are available in addition to those listed above. Only "particularly affordable" (based on price/size) and "abundantly available" sizes are currently listed here.
+Many additional sizes are available in addition to those listed above. Only "particularly affordable" (based on price/size) and "abundantly available" (based on number of sellers) sizes have been listed in the above table. The following sizes have been observed in limited availability:
+
+Additional known boxes that appear to be compatible (but are not abundantly available):
+
+| Outside dimensions | Model Number                 | Marking | Template Available | Template Tested | Printout Dimensions |
+| ------------------ |:----------------------------:|:-------:|:------------------:|:---------------:|:-------------------:|
+| 63x58x35 mm        | Unknown                      | None    | No                 | No              | Unknown             |
+| 95x65x55 mm        | Unknown                      | None    | No                 | No              | Unknown             |
+| 100x100x75 mm      | Unknown                      | None    | No                 | No              | Unknown             |
+| 100x70x50 mm       | Unknown                      | None    | No                 | No              | Unknown             |
+| 102x72x62 mm       | Unknown                      | None    | No                 | No              | Unknown             |
+| 110x80x45 mm       | Unknown                      | None    | No                 | No              | Unknown             |
+| 110x80x70 mm       | Unknown                      | None    | No                 | No              | Unknown             |
+| 125x125x75 mm      | Unknown                      | None    | No                 | No              | Unknown             |
+| 125x125x100 mm     | Unknown                      | None    | No                 | No              | Unknown             |
+| 130x80x70 mm       | Unknown                      | None    | No                 | No              | Unknown             |
+| 130x80x85 mm       | Unknown                      | None    | No                 | No              | Unknown             |
+| 160x80x55 mm       | Unknown                      | None    | No                 | No              | Unknown             |
+| 180x80x70 mm       | Unknown                      | None    | No                 | No              | Unknown             |
+| 192x188x100 mm     | Unknown                      | None    | No                 | No              | Unknown             |
+| 195x111x74 mm      | Unknown                      | None    | No                 | No              | Unknown             |
+| 240x160x90 mm      | Unknown                      | None    | No                 | No              | Unknown             |
+| 250x80x88 mm       | Unknown                      | None    | No                 | No              | Unknown             |
+| 260x183x95 mm      | Unknown                      | None    | No                 | No              | Unknown             |
+| 263x182x60 mm      | Unknown                      | None    | No                 | No              | Unknown             |
+| 263x182x95 mm      | Unknown                      | None    | No                 | No              | Unknown             |
+| 263x185x60 mm      | Unknown                      | None    | No                 | No              | Unknown             |
 
 #Creating Missing Templates
 
