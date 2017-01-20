@@ -153,8 +153,8 @@ List of known boxes that appear to be compatible:
 | 265x185x95 mm ***            | D14134                       | Unknown       | Needed          | Unknown             | 14.99            |
 
 \*: USD, on either ebay or AliExpress, single quantity, shipped to US address, as of January 2017.  
-\**: Identical dimensions for enclosures marketed as two different sizes. In addition to not having a marking identifier, the "83x58x33 mm" sample does not have a circular injection mold flash point in the center of the lid whereas the "85x58x33 mm" sample does.  
-\***: Six screws hold the lid on. See implications of this in Selection/Notes section.
+\*\*: Identical dimensions for enclosures marketed as two different sizes. In addition to not having a marking identifier, the "83x58x33 mm" sample does not have a circular injection mold flash point in the center of the lid whereas the "85x58x33 mm" sample does.  
+\*\*\*: Six screws hold the lid on. See implications of this in Selection/Notes section.
 
 #Selection/Notes
 
