@@ -133,24 +133,24 @@ While the process of making an underlayment is straightforward, it will help to 
 
 List of known boxes that appear to be compatible:
 
-| Outside dimensions           | Model Number                 | Marking | Template Status       | Printout Dimensions | Observed Price * |
-| ---------------------------- |:----------------------------:|:-------:|:---------------------:|:-------------------:| ----------------:|
-| 63x58x35 mm                  | Unknown                      | None    | Untested              | 71.6x89.7 mm        | 1.98             |
+| Outside dimensions           | Model Number                 | Marking       | Template Status | Printout Dimensions | Observed Price * |
+| ---------------------------- |:----------------------------:|:-------------:|:---------------------:|:-------------------:| ----------------:|
+| 63x58x35 mm                  | Unknown                      | None          | Untested        | 71.6x89.7 mm        | 1.98             |
 | 83x58x33 mm / 85x58x33 mm ** | Unknown / D7780              | None / KH-F20 | Tested          | 69.3x94.1 mm        | 2.19             |
-| 83x81x56 mm                  | Unknown                      | Unknown | Unavailable           | Unknown             | 4.66             |
-| 85x58x33 mm                  | D7780                        | KH-F20  | Tested                | 69.3x94.1 mm        | 1.44             |
-| 100x68x50 mm                 | D7782                        | KH-F4   | Untested              | 83.2x115.1 mm       | 2.22             |
-| 115x90x55 mm                 | D7783                        | KH-F3   | Untested              | 106.1x131.2 mm      | 2.86             |
-| 120x120x90 mm                | Unknown                      | Unknown | Unavailable           | Unknown             | 10.78            |
-| 158x90x60 mm                 | D14140                       | KH-F2   | Untested              | 117.4x185.1 mm      | 4.13             |
-| 160x110x90 mm                | D14143                       | None    | Untested              | 152.8,202.8 mm      | 8.66             |
-| 160x160x90 mm                | D14133                       | KH-F5   | Untested              | 205.4x205.4 mm      | 8.98             |
-| 7.3x5.7x3.0 in               | Jameco Valuepro 203-112F-1-R | Unknown | Unavailable           | Unknown             | 19.80            |
-| 200x120x56 mm / 200x120x55mm | Unknown                      | Unknown | Unavailable           | Unknown             | 8.14             |
-| 200x120x75 mm                | D7784                        | None    | Untested              | 135.0,214.8 mm      | 6.89             |
-| 200x120x113 mm               | Unknown                      | Unknown | Unavailable           | Unknown             | 15.58            |
-| 230x150x85 mm ***            | D14135                       | None    | Untested              | 170.6x250.4 mm      | 11.06            |
-| 265x185x95 mm ***            | D14134                       | Unknown | Unavailable           | Unknown             | 14.99            |
+| 83x81x56 mm                  | Unknown                      | Unknown       | Needed          | Unknown             | 4.66             |
+| 85x58x33 mm                  | D7780                        | KH-F20        | Tested          | 69.3x94.1 mm        | 1.44             |
+| 100x68x50 mm                 | D7782                        | KH-F4         | Untested        | 83.2x115.1 mm       | 2.22             |
+| 115x90x55 mm                 | D7783                        | KH-F3         | Untested        | 106.1x131.2 mm      | 2.86             |
+| 120x120x90 mm                | Unknown                      | Unknown       | Needed          | Unknown             | 10.78            |
+| 158x90x60 mm                 | D14140                       | KH-F2         | Untested        | 117.4x185.1 mm      | 4.13             |
+| 160x110x90 mm                | D14143                       | None          | Untested        | 152.8,202.8 mm      | 8.66             |
+| 160x160x90 mm                | D14133                       | KH-F5         | Untested        | 205.4x205.4 mm      | 8.98             |
+| 7.3x5.7x3.0 in               | Jameco Valuepro 203-112F-1-R | Unknown       | Needed          | Unknown             | 19.80            |
+| 200x120x56 mm / 200x120x55mm | Unknown                      | Unknown       | Needed          | Unknown             | 8.14             |
+| 200x120x75 mm                | D7784                        | None          | Untested        | 135.0,214.8 mm      | 6.89             |
+| 200x120x113 mm               | Unknown                      | Unknown       | Needed          | Unknown             | 15.58            |
+| 230x150x85 mm ***            | D14135                       | None          | Untested        | 170.6x250.4 mm      | 11.06            |
+| 265x185x95 mm ***            | D14134                       | Unknown       | Needed          | Unknown             | 14.99            |
 
 \*: USD, on either ebay or AliExpress, single quantity, shipped to US address, as of January 2017.  
 \**: Identical dimensions for enclosures marketed as two different sizes. In addition to not having a marking identifier, the "83x58x33 mm" sample does not have a circular injection mold flash point in the center of the lid whereas the "85x58x33 mm" sample does.  
@@ -170,24 +170,24 @@ Many additional sizes are available in addition to those listed above. Only "par
 
 Additional known boxes that appear to be compatible, but each has only one or two available sources:
 
-| Outside dimensions *          | Model Number                 | Marking | Template Status | Printout Dimensions |
-| ----------------------------- |:----------------------------:|:-------:|:---------------:|:-------------------:|
-| 95x65x55 mm                   | Unknown                      | None    | Unavailable     | Unknown             |
-| 100x100x75 mm                 | Unknown                      | None    | Unavailable     | Unknown             |
-| 102x72x62 mm                  | Unknown                      | None    | Unavailable     | Unknown             |
-| 110x80x45 mm                  | Unknown                      | None    | Unavailable     | Unknown             |
-| 110x80x70 mm                  | Unknown                      | None    | Unavailable     | Unknown             |
-| 125x125x75 mm                 | Unknown                      | None    | Unavailable     | Unknown             |
-| 125x125x100 mm                | Unknown                      | None    | Unavailable     | Unknown             |
-| 130x80x70 mm                  | Unknown                      | None    | Unavailable     | Unknown             |
-| 130x80x85 mm                  | Unknown                      | None    | Unavailable     | Unknown             |
-| 160x80x55 mm                  | Unknown                      | None    | Unavailable     | Unknown             |
-| 180x80x70 mm                  | Unknown                      | None    | Unavailable     | Unknown             |
-| 192x188x100 mm                | Unknown                      | None    | Unavailable     | Unknown             |
-| 195x111x74 mm                 | Unknown                      | None    | Unavailable     | Unknown             |
-| 240x160x90 mm                 | Unknown                      | None    | Unavailable     | Unknown             |
-| 250x80x88 mm                  | Unknown                      | None    | Unavailable     | Unknown             |
-| 263x182x60 mm / 263x185x60 mm | Unknown                      | None    | Unavailable     | Unknown             |
+| Outside dimensions *          | Model Number | Marking | Template Status | Printout Dimensions |
+| ----------------------------- |:------------:|:-------:|:---------------:|:-------------------:|
+| 95x65x55 mm                   | Unknown      | None    | Needed          | Unknown             |
+| 100x100x75 mm                 | Unknown      | None    | Needed          | Unknown             |
+| 102x72x62 mm                  | Unknown      | None    | Needed          | Unknown             |
+| 110x80x45 mm                  | Unknown      | None    | Needed          | Unknown             |
+| 110x80x70 mm                  | Unknown      | None    | Needed          | Unknown             |
+| 125x125x75 mm                 | Unknown      | None    | Needed          | Unknown             |
+| 125x125x100 mm                | Unknown      | None    | Needed          | Unknown             |
+| 130x80x70 mm                  | Unknown      | None    | Needed          | Unknown             |
+| 130x80x85 mm                  | Unknown      | None    | Needed          | Unknown             |
+| 160x80x55 mm                  | Unknown      | None    | Needed          | Unknown             |
+| 180x80x70 mm                  | Unknown      | None    | Needed          | Unknown             |
+| 192x188x100 mm                | Unknown      | None    | Needed          | Unknown             |
+| 195x111x74 mm                 | Unknown      | None    | Needed          | Unknown             |
+| 240x160x90 mm                 | Unknown      | None    | Needed          | Unknown             |
+| 250x80x88 mm                  | Unknown      | None    | Needed          | Unknown             |
+| 263x182x60 mm / 263x185x60 mm | Unknown      | None    | Needed          | Unknown             |
 
 \*: To find, search ebay. E.g., for the 96x65x55 mm, type "95 65 55 box" in ebay's search box.
 
