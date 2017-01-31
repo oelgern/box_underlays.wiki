@@ -131,7 +131,7 @@ While the process of making an underlayment is straightforward, it will help to 
 
 #Sizes
 
-List of known boxes that appear to be compatible:
+**List of known boxes that appear to be compatible:**
 
 | Outside dimensions           | Model Number                 | Marking       | Template Status | Printout Dimensions | Observed Price * |
 | ---------------------------- |:----------------------------:|:-------------:|:---------------:|:-------------------:| ----------------:|
@@ -168,7 +168,7 @@ Most boxes have a circular injection mold flash point. This flash is maybe 2-3 m
 
 Many additional sizes are available in addition to those listed above. Only "particularly affordable" (based on price/size) and "abundantly available" (based on number of sellers) sizes have been listed in the above table. The following sizes have been observed in limited availability:
 
-Additional known boxes that appear to be compatible, but each has only one or two available sources:
+**Additional known boxes that appear to be compatible, but each has only one or two available sources:**
 
 | Outside dimensions *          | Model Number | Marking | Template Status | Printout Dimensions |
 | ----------------------------- |:------------:|:-------:|:---------------:|:-------------------:|
