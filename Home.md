@@ -52,11 +52,12 @@ As long as all components in your project that a user needs to touch are mounted
 | 230x150x85 mm <sup>[5]</sup>    | D14135                       | None          | Not Tested      | 170.6x250.4 mm      | 11.06                         |
 | 265x185x95 mm <sup>[5]</sup>    | D14134                       | Unknown       | Not Available   | Unknown             | 14.31                         |
 
-[1]: USD, on either ebay or AliExpress, single quantity, shipped to US address, as of January 2017.  
-[2]: Identical dimensions for enclosures marketed as two different sizes. In addition to not having a marking identifier, the "83x58x33 mm" sample does not have a circular injection mold flash point in the center of the lid whereas the "85x58x33 mm" sample does.  
-[3]: Appears to be same enclosure as the 200x120x56 mm.  
-[4]: Multiple enclosures with 200x120 mm size lid appear to have identical lids, so that the template would also be identical. Those without "Not Available" template status have been confirmed to have identical lids.  
-[5]: Six screws hold the lid on. See implications of this in Selection/Notes section.  
+Notes:  
+1. USD, on either ebay or AliExpress, single quantity, shipped to US address, as of January 2017.  
+2. Identical dimensions for enclosures marketed as two different sizes. In addition to not having a marking identifier, the "83x58x33 mm" sample does not have a circular injection mold flash point in the center of the lid whereas the "85x58x33 mm" sample does.  
+3. Appears to be same enclosure as the 200x120x56 mm.  
+4. Multiple enclosures with 200x120 mm size lid appear to have identical lids, so that the template would also be identical. Those without "Not Available" template status have been confirmed to have identical lids.  
+5. Six screws hold the lid on. See implications of this in Selection/Notes section.  
 
 ---
 
@@ -207,8 +208,9 @@ Many additional sizes are available in addition to those listed above. Only "par
 | 263x182x60 mm <sup>[2]</sup>      | Unknown      | Unknown | Not Available   | Unknown             |
 | 263x185x60 mm <sup>[2]</sup>      | Unknown      | Unknown | Not Available   | Unknown             |
 
-[1]: To find, search ebay. E.g., for the 96x65x55 mm, type "95 65 55 box" in ebay's search box.  
-[2]: 263x182x60 mm and 263x185x60 mm enclosures appear to be the same enclosure.  
+Notes:  
+1. To find, search ebay. E.g., for the 96x65x55 mm, type "95 65 55 box" in ebay's search box.  
+2. 263x182x60 mm and 263x185x60 mm enclosures appear to be the same enclosure.  
 
 ---
 
