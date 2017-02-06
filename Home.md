@@ -108,26 +108,26 @@ While the process of making an underlayment is straightforward, it will help to 
 
 <img src="https://github.com/oelgern/box_underlays/wiki/images/controller.jpg" width="480">
 
-85x58x33mm enclosure:
+85x58x33 mm enclosure:
 
- * Rotary encoder with 44mm diameter control knob
+ * Rotary encoder with 44 mm diameter control knob
 
 ---
 
 <img src="https://github.com/oelgern/box_underlays/wiki/images/calculator.jpg" width="640">
 
-200x120x75mm enclosure:
+200x120x75 mm enclosure:
 
  * Row of 6 * 1.0" 7-segment LED display digits
  * Row of 2 * 1.8" 7-segment LED display digits
- * Illuminated pushbutton with 44mm diameter bezel; standard 1 1/8" arcade mount hole; small hole for tab that prevents rotation
- * Rotary encoder with 44mm diameter control knob
+ * Illuminated pushbutton with 44 mm diameter bezel; standard 1 1/8" arcade mount hole; small hole for tab that prevents rotation
+ * Rotary encoder with 44 mm diameter control knob
 
 ---
 
 <img src="https://github.com/oelgern/box_underlays/wiki/images/timer.jpg" width="480">
 
-168x135x80mm enclosure (no longer easily sourced; no template available):
+168x135x80 mm enclosure (no longer easily sourced; no template available):
 
  * Qty 5 banana jack sockets
  * 4 line by 20 character LCD character display
@@ -135,35 +135,41 @@ While the process of making an underlayment is straightforward, it will help to 
 
 ---
 
-###Untested Template Examples
+###Untested Examples
 
 <img src="https://github.com/oelgern/box_underlays/wiki/images/63x58x35_example.png" width="480">
 
-63x58x35mm enclosure
+63x58x35 mm enclosure
 
 ---
 
 <img src="https://github.com/oelgern/box_underlays/wiki/images/85x58x33_example.png" width="480">
 
-85x58x33mm enclosure
+85x58x33 mm enclosure
 
 ---
 
 <img src="https://github.com/oelgern/box_underlays/wiki/images/100x68x50_example.png" width="480">
 
-100x68x50mm enclosure
+100x68x50 mm enclosure
 
 ---
 
 <img src="https://github.com/oelgern/box_underlays/wiki/images/115x90x55_example.png" width="480">
 
-115x90x55mm enclosure
+115x90x55 mm enclosure
 
 ---
 
 <img src="https://github.com/oelgern/box_underlays/wiki/images/158x90x60_example.png" width="480">
 
-158x90x60mm enclosure
+158x90x60 mm enclosure
+
+---
+
+<img src="https://github.com/oelgern/box_underlays/wiki/images/230x150x85_example.png" width="480">
+
+230x150x85 mm enclosure
 
 ---
 
@@ -210,7 +216,7 @@ Many additional sizes are available in addition to those listed above. Only "par
 
 The author has no CAD experience and offers the following procedure only as an encouragement to others that have no experience. This procedure uses LibreCAD, but any CAD software should suffice as the elements in the templates are simple.
 
-1. Using pencil and paper, sketch a rough outline of what the template is going to look like. Include in the sketch the portions that will cover the edges of the underside of the lid and portions of those edges that curve and bend around the corners. Also include a tab (6mm width seems to be enough) to overlap the edge corner to tape to the adjacent edge side. Having this initial rough outline will help in knowing which measurments to take.
+1. Using pencil and paper, sketch a rough outline of what the template is going to look like. Include in the sketch the portions that will cover the edges of the underside of the lid and portions of those edges that curve and bend around the corners. Also include a tab (6 mm width seems to be enough) to overlap the edge corner to tape to the adjacent edge side. Having this initial rough outline will help in knowing which measurments to take.
 
 2. Using dial calipers, measure the inside distances of the underside of the lid. Measurements from all parallel surfaces should be recorded, along with radii of arcs. Also, the depth of the inside portion of the lid should be recorded. As there may be a few thousandths of an inch difference between one feature and another symmetrical feature, measure in multiple places and err on the side of choosing measurements that will result in smaller underlayment features.
 
