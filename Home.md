@@ -45,8 +45,8 @@ As long as all components in your project that a user needs to touch are mounted
 | 160x110x90 mm                   | D14143                       | None          | Not Tested      | 152.8x202.8 mm      | 8.66                          |
 | 160x160x90 mm                   | D14133                       | KH-F5         | Not Tested      | 205.4x205.4 mm      | 8.98                          |
 | 7.3x5.7x3.0 in                  | Jameco Valuepro 203-112F-1-R | Unknown       | Not Available   | Unknown             | 19.80                         |
-| 200x120x55 mm <sup>[3][4]</sup> | Unknown                      | Unknown       | Not Available   | Unknown             | 12.63                         |
-| 200x120x56 mm <sup>[4]</sup>    | Unknown                      | Unknown       | Not Available   | Unknown             | 8.14                          |
+| 200x120x55 mm <sup>[3][4]</sup> | Unknown                      | None          | Not Tested      | 135.0x214.8         | 12.63                         |
+| 200x120x56 mm <sup>[4]</sup>    | Unknown                      | None          | Not Tested      | 135.0x214.8         | 8.14                          |
 | 200x120x75 mm <sup>[4]</sup>    | D7784                        | None          | Not Tested      | 135.0x214.8 mm      | 6.89                          |
 | 200x120x113 mm <sup>[4]</sup>   | Unknown                      | Unknown       | Not Available   | Unknown             | 15.58                         |
 | 230x150x85 mm <sup>[5]</sup>    | D14135                       | None          | Not Tested      | 170.6x250.4 mm      | 11.06                         |
@@ -56,7 +56,7 @@ Notes:
 1. USD, on either ebay or AliExpress, single quantity, shipped to US address, as of January 2017.  
 2. Identical dimensions for enclosures marketed as two different sizes. In addition to not having a marking identifier, the "83x58x33 mm" sample does not have a circular injection mold flash point in the center of the lid whereas the "85x58x33 mm" sample does.  
 3. Appears to be same enclosure as the 200x120x56 mm.  
-4. Multiple enclosures with 200x120 mm size lid appear to have identical lids, so that the template would also be identical. Those without "Not Available" template status have been confirmed to have identical lids.  
+4. While the screw holes are in slightly different positions, and the seal channel is a different size, multiple enclosures with 200x120 mm sized lids appear to identical lid insets, so that the template would also be identical. Those without "Not Available" template status have been confirmed to require identical templates.  
 5. Six screws hold the lid on. See implications of this in Selection/Notes section.  
 
 ---
