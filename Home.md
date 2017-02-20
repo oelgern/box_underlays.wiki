@@ -36,7 +36,7 @@ As long as all components in your project that a user needs to touch are mounted
 | ------------------------------- |:----------------------------:|:-------------:|:---------------:|:-------------------:| -----------------------------:|
 | 63x58x35 mm                     | Unknown                      | None          | Not Tested      | 71.6x89.7 mm        | 1.98                          |
 | 83x58x33 mm <sup>[2]</sup>      | Unknown                      | None          | Tested          | 69.3x94.1 mm        | 2.19                          |
-| 83x81x56 mm                     | Unknown                      | Unknown       | Not Available   | Unknown             | 4.16                          |
+| 83x81x56 mm                     | Unknown                      | None          | Not Tested      | 95.2x97.2 mm        | 4.16                          |
 | 85x58x33 mm <sup>[2]</sup>      | D7780                        | KH-F20        | Tested          | 69.3x94.1 mm        | 1.44                          |
 | 100x68x50 mm                    | D7782                        | KH-F4         | Not Tested      | 83.2x115.1 mm       | 2.22                          |
 | 115x90x55 mm                    | D7783                        | KH-F3         | Not Tested      | 106.1x131.2 mm      | 2.86                          |
@@ -232,10 +232,10 @@ The author has no CAD experience and offers the following procedure only as an e
 
 7. Use the appropriate axes to add the lines and arcs that make up the outline of the underlayment to the **outline** layer.
 
-8. Turn off all except the **outline** layer, select all elements, and add a solid fill hatch to the **bare_hatch** layer.
+8. Hide all layers except the **outline** layer, select all elements, and add a solid fill hatch to the **bare_hatch** layer.
 
 9. Use the appropriate axes to add the lines that make up the creases to the **bare_creases** layer.
 
-10. If extra features need to be printed separately, add those to the **extra_hatches** and **extra_outline** layers as appropriate.
+10. If extra features--including lid side pylon covers for lids that use six screws--need to be printed separately, add those to the **extra_hatches** and **extra_outline** layers as appropriate.
 
 11. Save the dxf file and be sure to share your new template--contact the repository author if you need help with this.
