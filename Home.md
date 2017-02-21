@@ -40,7 +40,7 @@ As long as all components in your project that a user needs to touch are mounted
 | 85x58x33 mm <sup>[2]</sup>      | D7780                        | KH-F20        | Tested          | 69.3x94.1 mm        | 1.44                          |
 | 100x68x50 mm                    | D7782                        | KH-F4         | Not Tested      | 83.2x115.1 mm       | 2.22                          |
 | 115x90x55 mm                    | D7783                        | KH-F3         | Not Tested      | 106.1x131.2 mm      | 2.86                          |
-| 120x120x90 mm                   | Unknown                      | Unknown       | Not Available   | Unknown             | 10.78                         |
+| 120x120x90 mm                   | Unknown                      | None          | Not Tested      | 164.4x164.4 mm      | 10.78                         |
 | 158x90x60 mm                    | D14140                       | KH-F2         | Not Tested      | 117.4x185.1 mm      | 4.13                          |
 | 160x110x90 mm                   | D14143                       | None          | Not Tested      | 152.8x202.8 mm      | 8.66                          |
 | 160x160x90 mm                   | D14133                       | KH-F5         | Not Tested      | 205.4x205.4 mm      | 8.98                          |
@@ -50,7 +50,7 @@ As long as all components in your project that a user needs to touch are mounted
 | 200x120x75 mm <sup>[4]</sup>    | D7784                        | None          | Not Tested      | 135.0x214.8 mm      | 6.89                          |
 | 200x120x113 mm <sup>[4]</sup>   | Unknown                      | Unknown       | Not Available   | Unknown             | 15.58                         |
 | 230x150x85 mm <sup>[5]</sup>    | D14135                       | None          | Not Tested      | 170.6x250.4 mm      | 11.06                         |
-| 265x185x95 mm <sup>[5]</sup>    | D14134                       | Unknown       | Not Available   | Unknown             | 14.31                         |
+| 265x185x95 mm <sup>[5]</sup>    | D14134                       | None          | Not Tested      | 210.0x290.4 mm      | 14.31                         |
 
 Notes:  
 1. USD, on either ebay or AliExpress, single quantity, shipped to US address, as of January 2017.  
