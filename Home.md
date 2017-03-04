@@ -35,32 +35,33 @@ As long as all components in your project that a user needs to touch are mounted
 
 **Compatible and Cheap:**
 
-| Outside dimensions              | Model Number                 | Marking       | Template Status | Printout Dimensions | Observed Price <sup>[1]</sup> |
-| ------------------------------- |:----------------------------:|:-------------:|:---------------:|:-------------------:| -----------------------------:|
-| 63x58x35 mm                     | Unknown                      | None          | Not Tested      | 71.6x89.7 mm        | 1.98                          |
-| 83x58x33 mm <sup>[2]</sup>      | Unknown                      | None          | Tested          | 69.3x94.1 mm        | 2.19                          |
-| 83x81x56 mm                     | Unknown                      | None          | Not Tested      | 95.2x97.2 mm        | 4.16                          |
-| 85x58x33 mm <sup>[2]</sup>      | D7780                        | KH-F20        | Tested          | 69.3x94.1 mm        | 1.44                          |
-| 100x68x50 mm                    | D7782                        | KH-F4         | Not Tested      | 83.2x115.1 mm       | 2.22                          |
-| 115x90x55 mm                    | D7783                        | KH-F3         | Not Tested      | 106.1x131.2 mm      | 2.86                          |
-| 120x120x90 mm                   | Unknown                      | None          | Not Tested      | 164.4x164.4 mm      | 10.78                         |
-| 158x90x60 mm                    | D14140                       | KH-F2         | Not Tested      | 117.4x185.1 mm      | 4.13                          |
-| 160x110x90 mm                   | D14143                       | None          | Not Tested      | 152.8x202.8 mm      | 8.66                          |
-| 160x160x90 mm                   | D14133                       | KH-F5         | Not Tested      | 205.4x205.4 mm      | 8.98                          |
-| 7.3x5.7x3.0 in                  | Jameco Valuepro 203-112F-1-R | Unknown       | Not Available   | Unknown             | 19.80                         |
-| 200x120x55 mm <sup>[3][4]</sup> | Unknown                      | None          | Not Tested      | 135.0x214.8         | 12.63                         |
-| 200x120x56 mm <sup>[4]</sup>    | Unknown                      | None          | Not Tested      | 135.0x214.8         | 8.14                          |
-| 200x120x75 mm <sup>[4]</sup>    | D7784                        | None          | Not Tested      | 135.0x214.8 mm      | 6.89                          |
-| 200x120x113 mm <sup>[4]</sup>   | Unknown                      | Unknown       | Not Available   | Unknown             | 15.58                         |
-| 230x150x85 mm <sup>[5]</sup>    | D14135                       | None          | Not Tested      | 170.6x250.4 mm      | 11.06                         |
-| 265x185x95 mm <sup>[5]</sup>    | D14134                       | None          | Not Tested      | 210.0x290.4 mm      | 14.31                         |
+| Outside dimensions              | Model Number                 | Marking       | Template Status | Printout Dimensions <sup>[1]</sup> | Observed Price <sup>[2]</sup> |
+| ------------------------------- |:----------------------------:|:-------------:|:---------------:|:----------------------------------:| -----------------------------:|
+| 63x58x35 mm                     | Unknown                      | None          | Not Tested      | 71.6x89.7 mm                       | 1.98                          |
+| 83x58x33 mm <sup>[3]</sup>      | Unknown                      | None          | Tested          | 69.3x94.1 mm                       | 2.19                          |
+| 83x81x56 mm                     | Unknown                      | None          | Not Tested      | 95.2x97.2 mm                       | 4.16                          |
+| 85x58x33 mm <sup>[3]</sup>      | D7780                        | KH-F20        | Tested          | 69.3x94.1 mm                       | 1.44                          |
+| 100x68x50 mm                    | D7782                        | KH-F4         | Not Tested      | 83.2x115.1 mm                      | 2.22                          |
+| 115x90x55 mm                    | D7783                        | KH-F3         | Not Tested      | 106.1x131.2 mm                     | 2.86                          |
+| 120x120x90 mm                   | Unknown                      | None          | Not Tested      | 164.4x164.4 mm                     | 10.78                         |
+| 158x90x60 mm                    | D14140                       | KH-F2         | Not Tested      | 117.4x185.1 mm                     | 4.13                          |
+| 160x110x90 mm                   | D14143                       | None          | Not Tested      | 152.8x202.8 mm                     | 8.66                          |
+| 160x160x90 mm                   | D14133                       | KH-F5         | Not Tested      | 205.4x205.4 mm                     | 8.98                          |
+| 7.3x5.7x3.0 in                  | Jameco Valuepro 203-112F-1-R | Unknown       | Not Available   | Unknown                            | 19.80                         |
+| 200x120x55 mm <sup>[4][5]</sup> | Unknown                      | None          | Not Tested      | 135.0x214.8                        | 12.63                         |
+| 200x120x56 mm <sup>[5]</sup>    | Unknown                      | None          | Not Tested      | 135.0x214.8                        | 8.14                          |
+| 200x120x75 mm <sup>[5]</sup>    | D7784                        | None          | Not Tested      | 135.0x214.8 mm                     | 6.89                          |
+| 200x120x113 mm <sup>[5]</sup>   | Unknown                      | Unknown       | Not Available   | Unknown                            | 15.58                         |
+| 230x150x85 mm <sup>[6]</sup>    | D14135                       | None          | Not Tested      | 170.6x250.4 mm                     | 11.06                         |
+| 265x185x95 mm <sup>[6]</sup>    | D14134                       | None          | Not Tested      | 210.0x290.4 mm                     | 14.31                         |
 
 Notes:  
-1. USD, on either ebay or AliExpress, single quantity, shipped to US address, as of January 2017.  
-2. Identical dimensions for enclosures marketed as two different sizes. In addition to not having a marking identifier, the "83x58x33 mm" sample does not have a circular injection mold flash point in the center of the lid whereas the "85x58x33 mm" sample does.  
-3. Appears to be same enclosure as the 200x120x56 mm.  
-4. While the screw holes are in slightly different positions, and the seal channel is a different size, multiple enclosures with 200x120 mm sized lids appear to identical lid insets, so that the template would also be identical. Those without "Not Available" template status have been confirmed to require identical templates.  
-5. Lid attached with six screws. See implications of this in Selection/Notes section.  
+1. **Printout Dimensions** doesn't include additional features on the **extra_hatches** layer.
+2. USD, on either ebay or AliExpress, single quantity, shipped to US address, as of January 2017.  
+3. Identical dimensions for enclosures marketed as two different sizes. In addition to not having a marking identifier, the "83x58x33 mm" sample does not have a circular injection mold flash point in the center of the lid whereas the "85x58x33 mm" sample does.  
+4. Appears to be same enclosure as the 200x120x56 mm.  
+5. While the screw holes are in slightly different positions, and the seal channel is a different size, multiple enclosures with 200x120 mm sized lids appear to identical lid insets, so that the template would also be identical. Those without "Not Available" template status have been confirmed to require identical templates.  
+6. Lid attached with six screws. See implications of this in Selection/Notes section.  
 
 ---
 
