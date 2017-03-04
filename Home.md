@@ -181,7 +181,7 @@ While the process of making an underlayment is straightforward, it will help to 
 
 ---
 
-#Selection/Notes
+#Additional Details
 
 The boxes used to date have no mounting tabs protruding from their cuboid in shape. There are additional boxes available that have mounting tabs attached. To date, these latter type have not been tested by the author.
 
@@ -221,7 +221,11 @@ Notes:
 
 ---
 
-#Adding Missing Templates
+#Contributing
+
+Edits for existing templates and additional templates for additional boxes are welcome. The two tables--table of widely available boxes and table of not widely available boxes--can be combined if it makes sense. If there are other sources for additional compatible boxes, the sourcing and identification information should be provided if available.
+
+#New Template Procedure
 
 The author has no CAD experience and offers the following procedure only as an encouragement to others that have no experience. This procedure uses LibreCAD, but any CAD software should suffice as the elements in the templates are simple.
 
