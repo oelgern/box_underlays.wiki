@@ -6,7 +6,7 @@
 
 ---
 
-#What
+# What
 
 Ebay, AliExpress, and other online retailers offer quality electronic project enclosures with a transparent lid. The price of these enclosures start as low as 2 USD delivered to the US. The files in this repository are templates for the underlayments that fit the known available boxes.
 
@@ -14,7 +14,7 @@ Ebay, AliExpress, and other online retailers offer quality electronic project en
 
 ---
 
-#Why
+# Why
 
 These enclosures can be used to make professional-looking projects with high-quality control panels that have printed legends and graphics using only inexpensive tools:
 
@@ -31,7 +31,7 @@ As long as all components in your project that a user needs to touch are mounted
 
 ---
 
-#Sizes
+# Sizes
 
 **Compatible and Cheap:**
 
@@ -65,7 +65,7 @@ Notes:
 
 ---
 
-#How
+# How
 
 While the process of making an underlayment is straightforward, it will help to be familiar with the entire process before starting as mistakes in the first step, making the customized dxf file, will carry through to all subsequent steps.
 
@@ -110,9 +110,9 @@ While the process of making an underlayment is straightforward, it will help to 
 
 ---
 
-#Examples
+# Examples
 
-###Constructed Examples
+### Constructed Examples
 
 <img src="https://github.com/oelgern/box_underlays/wiki/images/controller.jpg" width="480">
 
@@ -143,7 +143,7 @@ While the process of making an underlayment is straightforward, it will help to 
 
 ---
 
-###Untested Examples
+### Untested Examples
 
 <img src="https://github.com/oelgern/box_underlays/wiki/images/63x58x35_example.png" width="480">
 
@@ -181,7 +181,7 @@ While the process of making an underlayment is straightforward, it will help to 
 
 ---
 
-#Additional Details
+# Additional Details
 
 The boxes used to date have no mounting tabs protruding from their cuboid in shape. There are additional boxes available that have mounting tabs attached. To date, these latter type have not been tested by the author.
 
@@ -221,11 +221,11 @@ Notes:
 
 ---
 
-#Contributing
+# Contributing
 
 Edits for existing templates and additional templates for additional boxes are welcome. The two tables--table of widely available boxes and table of not widely available boxes--can be combined if it makes sense. If there are other sources for additional compatible boxes, the sourcing and identification information should be provided if available.
 
-#New Template Procedure
+# New Template Procedure
 
 The author has no CAD experience and offers the following procedure only as an encouragement to others that have no experience. This procedure uses LibreCAD, but any CAD software should suffice as the elements in the templates are simple.
 
